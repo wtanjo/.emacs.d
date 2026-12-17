@@ -346,4 +346,6 @@ This function cannot handle correctly occasions where the cursor is on the last 
 
 (setq image-use-external-converter t)
 
+(add-to-list 'warning-suppress-types '(defvaralias))
+
 (provide 'utilities)
